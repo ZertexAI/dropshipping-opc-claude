@@ -32,7 +32,7 @@
 - [Entrada de la música como la referencia](musica-entrada-como-referencia.md) — intro sin voz igual que la ref.; verificar con espectrograma + whisper antes de entregar
 - [Perfil de personas en vídeos](perfil-personas-videos.md) — madres/señoras americanas normales (moño, gafas, chaleco); SIEMPRE desde foto de humano real, nunca caras inventadas
 - [Vídeos sin texto en pantalla](videos-sin-texto-en-pantalla.md) — CAMBIADA 02-12: referencia tal cual + primera línea NO ON-SCREEN TEXT; textos solo en montaje
-- [Entrega en Google Drive](entrega-google-drive.md) — G:\Mi unidad\<Tienda> Vídeos; copiar ahí cada vídeo final además de «Vídeos listos»
+- [Entrega en Google Drive](entrega-google-drive.md) — CAMBIADA 14-12: H:\Mi unidad\<Tienda>\Vídeos (Drive de ZertexAI, compartido con el socio), no G:
 - [Revisar objetos fotograma a fotograma](revisar-objetos-fotograma.md) — seguir cada objeto a 12 fps antes de dar ✅; nada de refs de producto con atrezo (6_bolsillo.png)
 - [Feedback mentor LoopCradle 30-11](feedback-mentor-loopcradle-30-11.md) — gancho propio de cada concepto (nunca reutilizar) + OK, fuente no CapCut clásica, CTA en el corte exacto, abrir caja, cuenta IG nueva
 - [Enseñar frames antes de corregir](ensenar-frames-antes-de-corregir.md) — controlar gasto en imágenes; enseñar cada frame y esperar: los cambios los decide él
