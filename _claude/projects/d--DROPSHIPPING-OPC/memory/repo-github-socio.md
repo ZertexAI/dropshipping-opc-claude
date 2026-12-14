@@ -13,7 +13,7 @@ metadata:
 - `D:\DROPSHIPPING-OPC` es el propio repo (rama `main`). `.gitignore` en **lista blanca** (`/*` + `!` para lo que entra): `.claude/skills` (sin `herramientas/ffmpeg`, `herramientas/rife`, `flowframes-integrado/bin`), `_claude/settings.json`, `_claude/projects/d--DROPSHIPPING-OPC/memory/`, `_instalacion/`, `_fuentes/`, `prompts/`, `skills_para_claude_app/`, `edicion_config.md`, `MEMORIA_PARA_CLAUDE_APP.md`, `LEEME.md`. Nunca credenciales, `_claude.json`, historial ni vídeos.
 - `.gitattributes` `* -text`: los .sh tienen que quedar en LF.
 - `_instalacion\`: `INSTALAR.bat` (D: o subst, clona en D:, variables CLAUDE_CONFIG_DIR/HF_HOME/PIP_CACHE_DIR, descarga ffmpeg de gyan.dev y RIFE 20221029 de GitHub, crea `.venv-img` desde `requirements_venv.txt`), `ACTUALIZAR.bat` (pull) y `GUARDAR.bat` (commit + pull --rebase + push). Cada PC firma como `usuario (PC)` con un email `.local`. Nunca se usa el email real.
-- `gh` no está instalado y su descarga quedó bloqueada: el remoto se crea en github.com/new y el push va con git + Git Credential Manager.
+- Remoto: **https://github.com/ZertexAI/dropshipping-opc-claude** (PRIVATE, cuenta GitHub del usuario = ZertexAI), subido 14-12. `gh` portátil en `D:\DROPSHIPPING-OPC\_tools\gh\bin\gh.exe`, config en `_tools\gh_config` (variable de usuario `GH_CONFIG_DIR`); `gh auth setup-git` hecho, así que git push va solo. Falta que el usuario invite al socio (Settings → Collaborators).
 - Sustituye a [[paquete-portatil-drive]] para memoria y skills.
 
 **Why:** que se sincronice en los dos sentidos con historial, sin copias que se pisen en Drive.

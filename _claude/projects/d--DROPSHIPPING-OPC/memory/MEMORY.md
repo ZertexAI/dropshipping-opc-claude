@@ -76,4 +76,4 @@
 - [Feedback mentor tienda 13-12](feedback-mentor-tienda-13-12.md) — solo Add to cart, una talla, garantías, ~200 reseñas con fotos, CTA con dominio, no responder comentarios
 - [Portavasos frío/calor](portavasos-frio-calor.md) — ref. @brewhalo 13-12; top 3 EE. UU.: policía, cultura negra, blue collar; V1 con proporciones mal, usar el recorte de cuerpo entero
 - [Nichos: Trends antes de variantes](nichos-con-trends-antes-de-variantes.md) — marcas/anime sí (es prueba); Google Trends EE. UU. + IG antes de crear ninguna variante (13-12)
-- [Repo GitHub para socio/otros PCs](repo-github-socio.md) — D:\DROPSHIPPING-OPC es repo git lista blanca; INSTALAR/ACTUALIZAR/GUARDAR.bat; falta remoto+push (14-12)
+- [Repo GitHub para socio/otros PCs](repo-github-socio.md) — github.com/ZertexAI/dropshipping-opc-claude privado; INSTALAR/ACTUALIZAR/GUARDAR.bat; lista blanca, sin credenciales ni vídeos (14-12)
