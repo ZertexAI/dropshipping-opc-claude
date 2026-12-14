@@ -17,7 +17,7 @@ Este repositorio es el "cerebro" del trabajo con Claude Code:
 2. Acepta la invitación al repositorio privado que te llega por email de GitHub.
 3. Abre PowerShell y ejecuta (si no tienes disco D:, el instalador crea uno virtual):
    ```
-   git clone https://github.com/USUARIO/dropshipping-opc-claude.git "$env:USERPROFILE\Desktop\dropshipping-opc-claude"
+   git clone https://github.com/ZertexAI/dropshipping-opc-claude.git "$env:USERPROFILE\Desktop\dropshipping-opc-claude"
    ```
    Si pide iniciar sesión en GitHub, se abre el navegador: entra con tu cuenta.
 4. Entra en la carpeta `_instalacion` del clon y haz doble clic en **INSTALAR.bat**. Hace lo siguiente:
