@@ -1,0 +1,20 @@
+{
+  "persona": "Nombre de la persona",
+  "instagram_research": "@cuenta_de_research",
+  "tus_cuentas": [],
+  "whatsapp": {
+    "numero": "+34 600 000 000",
+    "grupo": "Product Research OPC"
+  },
+  "artefacto": {
+    "slug": "",
+    "url": "",
+    "version": ""
+  },
+  "hora_pasada": "11:00",
+  "productos_por_pasada": 10,
+  "mercados": ["en", "es", "de", "it", "fr"],
+  "nichos_preferidos": [],
+  "nichos_evitar": [],
+  "numero_producto": 0
+}

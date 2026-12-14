@@ -1,0 +1,74 @@
+# Búsquedas para cazar productos en Instagram (una por línea, en instagram.com/explore/search/keyword/?q=...).
+# Claude las va rotando: cada pasada hace todas las de «Tendencias de ahora» y unas 15 del resto, empezando donde lo dejó.
+# Cuando encuentra una tendencia (2 o más cuentas con el mismo producto en menos de 7 días), la añade arriba.
+
+## Tendencias de ahora
+
+## Señales de venta (inglés)
+comment link to get yours
+comment shop for the link
+comment and i'll send you the link
+gift idea for him
+gift idea for her
+christmas gift idea
+best gift ever
+gift for mom
+gift for dad
+gift for grandma
+gift for boyfriend
+tiktok made me buy it
+must have gadget
+viral product
+i didn't know i needed this
+why didn't anyone tell me about this
+problem solved
+
+## Compradores que se etiquetan (inglés)
+dog mom
+cat mom
+nurse life
+teacher life
+golf dad
+fishing dad
+hunting season
+gamer gift
+book lover gift
+new mom must have
+car guy gift
+gym bro
+sports mom
+farm life
+camping must have
+truck accessories
+motorcycle gift
+
+## Español
+comenta link
+comenta y te mando el link
+idea de regalo
+regalo original
+regalo para mamá
+regalo para papá
+regalo para mi novio
+producto viral
+
+## Alemán
+kommentiere link
+geschenkidee
+geschenk für papa
+geschenk für mama
+das perfekte geschenk
+
+## Francés
+commente lien
+idée cadeau
+cadeau pour papa
+cadeau pour maman
+cadeau parfait
+
+## Italiano
+commenta link
+idea regalo
+regalo per papà
+regalo per la mamma
+regalo perfetto

@@ -1,0 +1,57 @@
+{
+  "_nota": "EJEMPLO FICTICIO: enseña la forma de la ficha que escribe Claude antes de nuevo_producto.py. Las cuentas y cifras son inventadas. Borra este campo en las fichas reales.",
+  "slug": "cojin-lectura-ejemplo",
+  "nombre": "Cojín de lectura con luz y bolsillos",
+  "corto": "Cojín lectura",
+  "sub": "Respaldo-cojín para leer en la cama, con luz LED, portavasos y bolsillos para libros.",
+  "ref": "https://www.instagram.com/cuenta_ejemplo_1/",
+  "video": "https://www.instagram.com/reel/CODIGOEJEMP/",
+  "foto": "img/cojin-lectura-ejemplo/producto.jpg",
+  "precio": "59,99 $ (tachado 99,99 $)",
+  "filtro": "@cuenta_ejemplo_1: 3,1 vídeos/día · 820 mil en 10 días · comentarios/vistas 0,11 % · 59,99 $",
+  "valor": [8, "59,99 $ con aspecto de mueble caro; foto de producto cuidada y caja regalo."],
+  "mercados": [
+    {"id": "en", "nombre": "Inglés", "banderas": "🇺🇸🇬🇧🇨🇦🇦🇺", "paises": "EE. UU., Reino Unido, Canadá, Australia", "audiencia": "XX M de lectores habituales (fuente 1)", "ig": "XXX M"},
+    {"id": "es", "nombre": "Español", "banderas": "🇪🇸🇲🇽🇦🇷🇨🇴", "paises": "España y Latinoamérica", "audiencia": "sin dato", "ig": "XXX M"},
+    {"id": "de", "nombre": "Alemán", "banderas": "🇩🇪🇦🇹🇨🇭", "paises": "Alemania, Austria, Suiza", "audiencia": "XX M (fuente 2)", "ig": "XX M"},
+    {"id": "it", "nombre": "Italiano", "banderas": "🇮🇹", "paises": "Italia", "audiencia": "sin dato", "ig": "XX M"},
+    {"id": "fr", "nombre": "Francés", "banderas": "🇫🇷🇧🇪🇨🇭🇨🇦", "paises": "Francia, Bélgica, Suiza, Quebec", "audiencia": "sin dato", "ig": "XX M"}
+  ],
+  "fuentes_tam": [["Fuente 1: cifra exacta y año", "https://ejemplo.org/estudio"], ["Usuarios de Instagram por país: DataReportal, Digital 2026", "https://datareportal.com/"]],
+  "cuentas": [
+    {"u": "cuenta_ejemplo_1", "tipo": "directa", "mercado": "en", "publico": "", "nicho": "", "web": "tienda-ejemplo.com", "precio": "59,99 $", "nota": ""},
+    {"u": "cuenta_ejemplo_2", "tipo": "directa", "mercado": "de", "publico": "", "nicho": "", "web": "", "precio": "", "nota": "Misma web que cuenta_ejemplo_1: mismo dueño."},
+    {"u": "cuenta_ejemplo_3", "tipo": "otro nicho", "mercado": "en", "publico": "", "nicho": "Gamers (respaldo para jugar en la cama)", "web": "", "precio": "", "nota": ""},
+    {"u": "cuenta_ejemplo_4", "tipo": "indirecta", "mercado": "es", "publico": "", "nicho": "Almohada de lectura sin luz", "web": "", "precio": "", "nota": ""},
+    {"u": "tu_cuenta", "tipo": "nuestra", "mercado": "en", "publico": "", "nicho": "", "web": "", "precio": "", "nota": "Cuenta de la persona."}
+  ],
+  "otros_extra": [{"u": "cuenta_ejemplo_5", "nicho": "Tejedoras", "mercado": "en", "vmax": 1500000, "seguidores": 12000, "nota": "Sin perfil leído: solo se vio un reel en la búsqueda."}],
+  "libres": ["Estudiantes (respaldo para estudiar en la cama)", "Embarazadas"],
+  "conceptos": [
+    {"t": "Cola de lectoras en la librería con la caja", "d": "Gancho de sorpresa: todas llevan la misma caja. Corte al producto montado en la cama.", "v": 2400000, "n": 6,
+     "ej": [{"u": "cuenta_ejemplo_1", "code": "CODIGOEJEMP", "v": 2400000}], "img": "img/cojin-lectura-ejemplo/CODIGOEJEMP.jpg",
+     "como": "Graba la cola (o una estantería llena de tus cajas) y el plano en la cama con la luz encendida."}
+  ],
+  "conceptos_adaptar": [
+    {"t": "«Don't show this to a gamer»", "origen": "Otro nicho: gamers", "d": "El mismo respaldo con mando y snacks.", "v": 900000,
+     "ej": [{"u": "cuenta_ejemplo_3", "code": "CODIGOEJEM2", "v": 900000}], "como": "Mismo plano con libros y té: «Don't show this to a book girlie»."}
+  ],
+  "enfoques": [
+    {"t": "Regalo para la que lee en la cama", "d": "Pareja o hija que lee cada noche.", "ej": "cuenta_ejemplo_1 2,4 M", "estado": "Funciona (≥1 M)"}
+  ],
+  "ganchos": [
+    {"texto": "Don't show this to a book girlie 🫣📖", "u": "cuenta_ejemplo_1", "v": 2400000, "fecha": "2026-12-01", "code": "CODIGOEJEMP", "img": "img/cojin-lectura-ejemplo/CODIGOEJEMP.jpg", "concepto": "Cola de lectoras con la caja."}
+  ],
+  "nicho": {
+    "callouts": [["book girlie", "aparece en 12 captions"], ["bookworm", "8 captions"]],
+    "sonidos": [{"n": "Nombre del sonido", "a": "Artista o «audio original»", "d": "15 s", "p": "usado en 9 reels del producto", "uso": "de fondo en el plano de la cama"}],
+    "cta": [{"palabra": "BOOK", "n": 14}],
+    "cta_ejemplos": {"en": ["Comment BOOK and I'll send you the link 📚"], "es": ["Comenta LIBRO y te paso el enlace 📚"], "de": ["Kommentiere BUCH und ich schicke dir den Link 📚"], "it": ["Commenta LIBRO e ti mando il link 📚"], "fr": ["Commente LIVRE et je t'envoie le lien 📚"]},
+    "emojis": [["📚", 30], ["🫣", 18]],
+    "hashtags": [["#booktok", 22], ["#bookstagram", 19]],
+    "captions": 64
+  },
+  "plan": ["Entrar ya en alemán (2 cuentas activas) con el concepto de la cola en la librería.", "Grabar 3 conceptos el primer día: cola, unboxing en la cama y antes/después."],
+  "excluidas": [{"u": "cuenta_ejemplo_6", "nota": "Ahora vende otro producto."}],
+  "limites": ["Vistas leídas de la cuadrícula de reels el 02/12; fecha de cada reel sacada de su código (±1 h).", "TAM de Italia y Francia sin fuente oficial: «sin dato»."]
+}

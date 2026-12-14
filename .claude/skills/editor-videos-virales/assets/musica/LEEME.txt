@@ -1,0 +1,5 @@
+Esta carpeta va vacía a propósito: la skill no incluye canciones.
+
+Si quieres una canción por defecto (la que se usa cuando no se elige otra), guárdala aquí con el nombre
+cancion_por_defecto.m4a (vale también .mp3). Tú decides y respondes de los derechos de la música que uses.
+Consejo: canción famosa que pegue con tu producto o tu nicho; evita las pistas genéricas de librería.

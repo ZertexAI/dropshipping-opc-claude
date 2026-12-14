@@ -1,0 +1,5 @@
+SKILL AHORRO · todas tus escenas en un solo vídeo
+
+1. Arrastra «Skill AHORRO.md» a un chat de Claude (web, app o Claude Code) y escribe «hola».
+2. La primera vez te hace unas preguntas sobre tus vídeos y te devuelve tu propio archivo, con tu ficha dentro. A partir de ahí, arrastra ese.
+3. En cada vídeo, sube las imágenes en orden: te da el prompt para animarlas todas en un solo vídeo de Seedance y cuántos créditos te ahorras.

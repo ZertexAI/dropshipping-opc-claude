@@ -1,0 +1,46 @@
+# Lista blanca: por defecto NO se sube nada de D:\DROPSHIPPING-OPC.
+# Solo entra lo que se abre con "!". Vídeos, referencias, avatares, música,
+# tiendas, cachés, credenciales e historial de chats se quedan fuera.
+/*
+
+!/.gitignore
+!/.gitattributes
+!/LEEME.md
+!/edicion_config.md
+!/MEMORIA_PARA_CLAUDE_APP.md
+!/_instalacion/
+!/_fuentes/
+!/prompts/
+!/skills_para_claude_app/
+
+# Skills del proyecto (sin los binarios: el instalador los descarga)
+!/.claude/
+/.claude/*
+!/.claude/skills/
+/.claude/skills/editor-videos-virales/herramientas/ffmpeg/
+/.claude/skills/editor-videos-virales/herramientas/rife/
+/.claude/skills/flowframes-integrado/bin/
+
+# Configuración de Claude Code: solo ajustes y memoria.
+# NUNCA: .credentials.json, history.jsonl, conversaciones, caché, plugins.
+!/_claude/
+/_claude/*
+!/_claude/settings.json
+!/_claude/projects/
+/_claude/projects/*
+!/_claude/projects/d--DROPSHIPPING-OPC/
+/_claude/projects/d--DROPSHIPPING-OPC/*
+!/_claude/projects/d--DROPSHIPPING-OPC/memory/
+
+# Por si acaso, aunque estén dentro de una carpeta permitida
+*.credentials.json
+.credentials.json
+*.env
+.env*
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+__pycache__/
+*.pyc

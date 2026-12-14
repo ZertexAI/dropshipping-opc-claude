@@ -1,0 +1,78 @@
+- [Higgsfield sí está conectado](higgsfield-siempre-conectado.md) — el aviso de autenticación al inicio es falso; probar con balance antes de decir nada
+﻿- [No usar disco C:](no-usar-disco-c.md) — todo archivo de trabajo/salida va en D:\DROPSHIPPING-OPC
+- [Replicar acción exacta al animar](replicar-accion-exacta-video.md) — analizar a 12 fps la acción real; prueba a 720p (02-12)
+- [Skill de edición de vídeo](skill-editor-videos.md) — editor-videos-virales instalada y configurada; leer edicion_config.md + rutas de Python/ffmpeg
+- [GlintRun concepto 1 — estado](glintrun-concepto1-estado.md) — hook 1-5 hecho a 1080p, siguiente planos 6-7; media_ids y preferencias
+- [Estilo de texto CapCut](estilo-texto-capcut.md) — letra = capas _txth de outlier_v3 (PESO_TEXTO=600, 72 px, SIN BORDE_CAPA 0.085); comparar píxel a píxel (13-12)
+- [No generar sin orden](no-generar-sin-orden.md) — vídeos y lotes nunca sin su OK (jamás Genjutsu); frames sueltos sí, ver generaciones
+- [Quién lanza las generaciones](generaciones-las-lanza-el-usuario.md) — decir modelo y coste antes de todo (frames incluidos); frame → OK → una prueba → OK → tanda
+- [GlintRun concepto 3](glintrun-concepto3.md) — réplica transformada del vídeo del café derramado en tienda; escenas, media_id ref
+- [Wan 3.0 modo References](wan3-modo-referencias.md) — Wan 3.0 Prime para gancho (start_image) y B-roll (sin frame, solo producto); References con vídeo solo para copiar movimientos (09-12)
+- [TwilightDrive (ref. HaulVisor) — producto en test](haulvisor-producto.md) — parasol día/noche clip-on, nicho camioneros, web en Whop, guiones de Museai
+- [Retoques sin regenerar](retoques-sin-regenerar.md) — Quitar algo de una imagen aprobada = prompt de edición en Nano Banana 3; nada de retoques locales (09-12)
+- [Un solo vídeo por bloque](un-solo-video-por-bloque.md) — CAMBIADA 09-12: gancho + resto de una; toma mala → recortar en montaje, si no, solo el tramo
+- [GuardarFrames herramienta](guardarframes-herramienta.md) — descargador de reels+capturas; fallback gallery-dl, sesión IG limitada (nov 2026)
+- [Formato vídeo de producto](formato-video-producto.md) — 5 bloques + música en beat/drop, para cualquier producto; detalle en la skill
+- [Carpeta de avatares](carpeta-avatares.md) — guardar cada avatar que mande en D:\DROPSHIPPING-OPC\avatares
+- [Web TwilightDrive en Whop](twilightdrive-web-whop.md) — app `app_rEnLzAdz3wocs0` del constructor Whop; flujo editar/compilar/desplegar + sistema de reseñas
+- [Abrir carpetas](abrir-carpetas.md) — copiar referencias a carpeta _SUBIR_<escena>, abrirla y borrarla cuando diga que lo ha hecho
+- [Referencias de Pinterest](pinterest-referencias.md) — gallery-dl por búsqueda, sin login; habitaciones no se pasan como referencia (02-12)
+- [Avatares reales de referencia](avatares-reales-referencia.md) — al pedir avatar, fotos de personas reales (no IA) para pruebas internas; cada vez
+- [Referencias sin IA](referencias-sin-ia.md) — descartar todo lo hecho con IA, sobre todo avatares; metadatos + revisión a resolución completa
+- [Skill AHORRO](skill-ahorro.md) — varias imágenes → un solo clip Wan 3.0/Seedance 2.5; instalada adaptada + precios por segundo
+- [Proyecto Claude app móvil](proyecto-claude-app-movil.md) — MEMORIA_PARA_CLAUDE_APP.md subido a claude.ai; ofrecer regenerarlo si cambia la memoria
+- [Conceptos al testear](conceptos-al-testear.md) — mentor: variar conceptos (nunca repetir) + criterios de selección de producto
+- [YarnBelly — oveja portaovillos](yarnbelly-producto.md) — producto nuevo nov 2026, marca YarnBelly, riesgo proveedor, logo en YarnBelly\branding
+- [LoopCradle — cojín-sillón crochet](sillon-crochet-producto.md) — marca elegida 27-11, competencia RowRest/@pawnfindi, mockups en D:\DROPSHIPPING-OPC\LoopCradle
+- [No inventar producto](no-inventar-producto.md) — revisar cada aparición del producto y los textos de las cajas a resolución completa; si no hay referencia fiable, quitarlo
+- [Coste por resolución de imagen](coste-resolucion-imagenes.md) — Imágenes: Nano Banana 3 a 2k para todo (0,75 cr); GPT 2.6 y NB 2.1 ya no se usan (09-12)
+- [Skills del mentor](skills-mentor-workflow.md) — MANDA la skill workflow-videos-ia de Raúl (versión 09-12, instalada 10-12 con el 9b de metadatos); entrega en «Vídeos listos» de D: + SIEMPRE Drive
+- [Sin frame final](sin-frame-final.md) — Gancho solo con frame inicial; frame final solo si él lo pide; Kling 4.0 fuera (09-12)
+- [Web LoopCradle en Whop](loopcradle-web-whop.md) — loopcradle.whop.site + loopcradle.com (Nominalia, DNS 28-11), app `app_8tc2GIZrepCJdM`, paleta para gente mayor, pendientes (email, precio)
+- [Entrada de la música como la referencia](musica-entrada-como-referencia.md) — intro sin voz igual que la ref.; verificar con espectrograma + whisper antes de entregar
+- [Perfil de personas en vídeos](perfil-personas-videos.md) — madres/señoras americanas normales (moño, gafas, chaleco); SIEMPRE desde foto de humano real, nunca caras inventadas
+- [Vídeos sin texto en pantalla](videos-sin-texto-en-pantalla.md) — CAMBIADA 02-12: referencia tal cual + primera línea NO ON-SCREEN TEXT; textos solo en montaje
+- [Entrega en Google Drive](entrega-google-drive.md) — G:\Mi unidad\<Tienda> Vídeos; copiar ahí cada vídeo final además de «Vídeos listos»
+- [Revisar objetos fotograma a fotograma](revisar-objetos-fotograma.md) — seguir cada objeto a 12 fps antes de dar ✅; nada de refs de producto con atrezo (6_bolsillo.png)
+- [Feedback mentor LoopCradle 30-11](feedback-mentor-loopcradle-30-11.md) — gancho propio de cada concepto (nunca reutilizar) + OK, fuente no CapCut clásica, CTA en el corte exacto, abrir caja, cuenta IG nueva
+- [Enseñar frames antes de corregir](ensenar-frames-antes-de-corregir.md) — controlar gasto en imágenes; enseñar cada frame y esperar: los cambios los decide él
+- [Las refs contaminan objetos](refs-contaminan-objetos.md) — pasar solo el frame validado del plano; la hebra buena sale de f3_ovillo_v3 del unboxing
+- [Nada delante del producto](nada-delante-del-producto.md) — sin doseles, postes ni barrotes entre la cámara y el avatar/producto
+- [Nunca mirar a cámara](no-mirar-a-camara.md) — sonrisa solo mirando la labor; nada de «smiles happily»; revisar la mirada a 12 fps
+- [Frame por escena](frame-por-escena-de-la-ref.md) — SUSTITUIDA 09-12: solo el gancho lleva frame; el resto, prompt toma a toma sin frames
+- [Mezcla música + CTA al final](mezcla-musica-sonido-cta.md) — canción limpia de Drive en el trozo de la ref., sonido IA ~13 dB debajo, -12 LUFS; CTA ≈10 s en golpe fuerte
+- [Ganchos de texto del mentor](ganchos-de-texto.md) — lista literal por mecanismo (virales + emocionales); consultarla al elegir gancho para cada vídeo de referencia
+- [El texto del gancho acaba en el corte](texto-gancho-acaba-en-el-corte.md) — el segundo texto entra en el fotograma en que cambia la escena; «mismo texto» no es «mismos tiempos»
+- [Skill Product Research](skill-product-research.md) — instalada y adaptada a Windows 02-12; config y artefacto hechos 03-12; falta Chrome, grupo WhatsApp y primera pasada; con licencia se pasan siempre
+- [Topaz a 2048 px](topaz-a-2048.md) — 2K en la web lo lanza él; NUNCA 4K/2160p por el conector (08-12); los scripts de montaje fuerzan 1080
+- [Cama perro co-sleeper](cama-perro-cosleeper.md) — producto elegido por el mentor 04-12 (EE. UU.); marca propuesta CuddleDock (falta OK); content research en CamaPerro-CoSleeper\content-research
+- [Informes al grupo en PDF](informes-grupo-en-pdf.md) — informes para el grupo de WhatsApp como PDF adjunto (el artefacto es privado); cómo adjuntarlo
+- [Variante de producto](variante-de-producto.md) — mentor 04-12: mismo producto con otro diseño, u otro producto para el mismo problema y público (codera → rodillera)
+- [Kitty Roll gato (@purrmora.us)](kitty-roll-gato.md) — mandado 04-12: funda-sofá enrollable para gato, otro producto que la co-sleeper; research parcial, falta competencia 5 idiomas
+- [DoxieBun funda-sofá teckel](doxiebun-sofaroll-teckel.md) — OK mentor 05-12: variante perro de Kitty Roll en perrito caliente; marca propuesta DoxieBun; mockups en SofaRoll-Teckel; tienda: una sola talla Medium 73×52 (13-12) y preorder 4–6 semanas (07-12)
+- [Fondo según el ángulo de cámara](fondo-segun-angulo-camara.md) — si gira la cámara, detrás sale otra parte del salón; plano de la habitación antes de los frames
+- [Comparar frame con la referencia](comparar-frame-con-referencia.md) — lado a lado con el fotograma de la ref. antes de enseñarlo: encuadre, escala del producto y acción; no decir «como la ref.» sin comprobarlo
+- [No copiar el atrezo de la referencia](no-copiar-atrezo-de-la-ref.md) — del fotograma de la ref. solo cámara, escala y acción; objetos y decoración siempre nuestros
+- [Wan 3.0: guía máx. ~12 s](wan3-guia-max-12s.md) — guía de 16 s falla siempre; partir por un corte en tramos ≤12 s
+- [Revisar música y textos al terminar](revisar-musica-y-textos-al-terminar.md) — SIEMPRE: música vs ref. (beats, letra, cortes, final) + cada cambio de texto, antes de entregar; gancho a y=0.15
+- [Branding = textos de perfil](branding-es-textos-perfil.md) — «branding para redes» = nombre + bio + presentación; nada de imágenes salvo que lo pida
+- [Borrar metadatos del vídeo](borrar-metadatos-video.md) — SIEMPRE: tras Flowframes + OK, limpiar_metadatos.sh (lo hago yo) antes de Vídeos listos, Drive o WhatsApp
+- [Producto apoyado](producto-apoyado.md) — que no flote: hundido en el cojín + sombra de contacto; revisar el borde antes de enseñar
+- [Frames solo donde hacen falta](frames-solo-donde-hacen-falta.md) — Un solo frame por vídeo (el del gancho); lo que entra en plano va en el prompt (09-12)
+- [No esperar generaciones largas](no-esperar-generaciones-largas.md) — vídeos/Topaz: lanzar, apuntar job id y parar; nada de jobs_wait en bucle (05-12)
+- [No pasar la ref. entera como vídeo guía](no-video-ref-entera-con-producto.md) — SUSTITUIDA 09-12: gancho Prime + resto de una sin frames; guía de vídeo solo si el prompt no basta
+- [La guía gris copia el decorado](guia-gris-copia-decorado.md) — blur 3 = Wan calca cuadros/repisas/objetos de la ref.; tapar zonas de decorado en gris liso + sigma ≥8, describir el fondo por plano
+- [Bandera de EE. UU. en el salón](bandera-eeuu-en-salon.md) — siempre en todo frame de salón desde el primer intento, mismo sitio en todo el vídeo
+- [Casa americana real, no de postal](casa-americana-real-no-postal.md) — SIEMPRE foto real de Pinterest como referencia del salón (nunca solo descrito, 13-12); sin nieve ni cabaña
+- [Ropa del avatar desde Pinterest](ropa-avatar-desde-pinterest.md) — nada de cuadros rojos por defecto ni ropa como la ref.; hoja de outfits de Pinterest y elige él
+- [Colocar producto apoyado, no en el aire](colocar-producto-apoyado-no-en-el-aire.md) — tela blanda que baja y se apoya en el asiento contra el posabrazos; nunca "held flat in the air" (09-12)
+- [Cachés y datos en D:](cachés-y-datos-en-d.md) — CLAUDE_CONFIG_DIR, HF_HOME, pip y npm redirigidos a D: (10-12); nada de Downloads
+- [Outlier DoxieBun — réplica en masa](outlier-doxiebun-replica.md) — Raúl 10-12: mismo gancho, cambiar perro/fondo/ángulo; nunca inventar concepto nuevo
+- [Cámara hacia atrás en el reveal](camara-hacia-atras-en-reveal.md) — le encanta el alejamiento (pull-back) del gancho v6 hasta enseñar el producto; pedirlo explícito, solo hacia fuera
+- [Modelos de vídeo permitidos](modelos-video-permitidos.md) — Raúl 11-12: Wan 3.0 One (normal), Wan 3.0 Prime y MAGI-2; One NO está descartado
+- [Caché de Drive llena C:](cache-drive-llena-c.md) — lo copiado a G: se cachea en C: (8,6 GB el 13-12); nada de vídeos en el paquete portátil
+- [Skill auditoria-tienda](skill-auditoria-tienda.md) — instalada 13-12 (python -I -X utf8, salida en D:\auditorias-tienda); DoxieBun 66/100, reseñas = CRÍTICO; tienda-shopify-outlier sin instalar
+- [Paquete portátil en Drive](paquete-portatil-drive.md) — G:\Mi unidad\CLAUDE CODE PORTATIL, actualizado 12-12; scripts a _claude, nunca copiar credenciales
+- [Feedback mentor tienda 13-12](feedback-mentor-tienda-13-12.md) — solo Add to cart, una talla, garantías, ~200 reseñas con fotos, CTA con dominio, no responder comentarios
+- [Portavasos frío/calor](portavasos-frio-calor.md) — ref. @brewhalo 13-12; top 3 EE. UU.: policía, cultura negra, blue collar; V1 con proporciones mal, usar el recorte de cuerpo entero
+- [Nichos: Trends antes de variantes](nichos-con-trends-antes-de-variantes.md) — marcas/anime sí (es prueba); Google Trends EE. UU. + IG antes de crear ninguna variante (13-12)
