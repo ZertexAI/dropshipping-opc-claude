@@ -74,6 +74,6 @@
 - [Skill auditoria-tienda](skill-auditoria-tienda.md) — instalada 13-12 (python -I -X utf8, salida en D:\auditorias-tienda); DoxieBun 66/100, reseñas = CRÍTICO; tienda-shopify-outlier sin instalar
 - [Paquete portátil en Drive](paquete-portatil-drive.md) — G:\Mi unidad\CLAUDE CODE PORTATIL, actualizado 12-12; scripts a _claude, nunca copiar credenciales
 - [Feedback mentor tienda 13-12](feedback-mentor-tienda-13-12.md) — solo Add to cart, una talla, garantías, ~200 reseñas con fotos, CTA con dominio, no responder comentarios
-- [Portavasos frío/calor](portavasos-frio-calor.md) — ref. @brewhalo 13-12; top 3 EE. UU.: policía, cultura negra, blue collar; V1 con proporciones mal, usar el recorte de cuerpo entero
+- [Portavasos frío/calor](portavasos-frio-calor.md) — ref. @brewhalo 13-12; top 3 NFL/NASCAR/Star Wars; NASCAR sin competencia en la web (14-12), V3 hecha; ref. de forma = foto de estudio brew_halo.png
 - [Nichos: Trends antes de variantes](nichos-con-trends-antes-de-variantes.md) — marcas/anime sí (es prueba); Google Trends EE. UU. + IG antes de crear ninguna variante (13-12)
 - [Repo GitHub para socio/otros PCs](repo-github-socio.md) — github.com/ZertexAI/dropshipping-opc-claude privado; INSTALAR/ACTUALIZAR/GUARDAR.bat; lista blanca, sin credenciales ni vídeos (14-12)

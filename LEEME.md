@@ -7,7 +7,7 @@ Este repositorio es el "cerebro" del trabajo con Claude Code:
 - **Ajustes** (`_claude/settings.json`), `edicion_config.md`, fuentes (`_fuentes/`), prompts y archivos para la app del móvil.
 
 **No está aquí** (a propósito):
-- Vídeos, referencias, avatares y música. Eso va en Google Drive.
+- Vídeos, referencias, avatares y música. Eso está en el Drive de ZertexAI (`ESPACIO DE TRABAJO`).
 - Sesiones y contraseñas. Cada uno entra con su propia cuenta.
 - Historial de chats.
 
@@ -27,7 +27,8 @@ Este repositorio es el "cerebro" del trabajo con Claude Code:
    - crea el entorno de Python.
    Después puedes borrar la copia del Escritorio.
 5. Cierra VS Code del todo, vuelve a abrirlo, abre la carpeta `D:\DROPSHIPPING-OPC` e inicia sesión en Claude.
-6. En claude.ai, ve a **Ajustes > Conectores** y conecta **Higgsfield**, **Google Drive** y **Shopify** con tu cuenta. Para gastar los mismos créditos de Higgsfield, pide que te añadan al workspace.
+6. **Material pesado** (vídeos, referencias, avatares, música, research de las tiendas): está en el Drive de ZertexAI, en `Mi unidad\ESPACIO DE TRABAJO`. Copia todo su contenido dentro de `D:\DROPSHIPPING-OPC` (acepta combinar carpetas).
+7. En claude.ai, ve a **Ajustes > Conectores** y conecta **Higgsfield**, **Google Drive** y **Shopify** con tu cuenta. Para gastar los mismos créditos de Higgsfield, pide que te añadan al workspace.
 
 ## Día a día
 

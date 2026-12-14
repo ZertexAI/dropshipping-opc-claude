@@ -14,6 +14,7 @@ metadata:
 - `.gitattributes` `* -text`: los .sh tienen que quedar en LF.
 - `_instalacion\`: `INSTALAR.bat` (D: o subst, clona en D:, variables CLAUDE_CONFIG_DIR/HF_HOME/PIP_CACHE_DIR, descarga ffmpeg de gyan.dev y RIFE 20221029 de GitHub, crea `.venv-img` desde `requirements_venv.txt`), `ACTUALIZAR.bat` (pull) y `GUARDAR.bat` (commit + pull --rebase + push). Cada PC firma como `usuario (PC)` con un email `.local`. Nunca se usa el email real.
 - Remoto: **https://github.com/ZertexAI/dropshipping-opc-claude** (PRIVATE, cuenta GitHub del usuario = ZertexAI), subido 14-12. `gh` portátil en `D:\DROPSHIPPING-OPC\_tools\gh\bin\gh.exe`, config en `_tools\gh_config` (variable de usuario `GH_CONFIG_DIR`); `gh auth setup-git` hecho, así que git push va solo. Falta que el usuario invite al socio (Settings → Collaborators).
+- **Material pesado para el socio:** copiado el 14-12 a `H:\Mi unidad\ESPACIO DE TRABAJO` (Drive de la cuenta zertexai.contacto, compartida con el socio; ~3 GB), con la misma estructura que D:\DROPSHIPPING-OPC y su LEEME.txt. Sin «Para validar» de SofaRoll, sin GlintRun/LoopCradle, sin cachés. Esto **NO** cambia la regla de entrega: los vídeos finales siguen yendo a G: ([[entrega-google-drive]]). Lo de H: es solo para que el socio tenga el espacio de trabajo; actualizarlo solo si lo pide.
 - Sustituye a [[paquete-portatil-drive]] para memoria y skills.
 
 **Why:** que se sincronice en los dos sentidos con historial, sin copias que se pisen en Drive.
