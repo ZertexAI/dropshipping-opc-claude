@@ -1,6 +1,6 @@
 ---
 name: entrega-google-drive
-description: "CAMBIADA 14-12: vídeos finales al Drive de ZertexAI (zertexai.contacto, unidad H: en este PC), <Tienda>\\Vídeos; ya no al G: personal"
+description: "Los vídeos finales se suben también a Google Drive (unidad G:, Drive para escritorio) en la carpeta «<Tienda> Vídeos»"
 metadata:
   node_type: memory
   type: project
@@ -8,9 +8,7 @@ metadata:
   modified: 2026-11-28T16:47:15.924Z
 ---
 
-**14-12-2026 (VIGENTE):** el destino pasa a ser el Drive de la cuenta compartida con el socio, **zertexai.contacto** (misma cuenta ZertexAI que el repo de GitHub, ver [[repo-github-socio]]). En este PC está montada como **H:\Mi unidad** (G: sigue siendo la cuenta personal del usuario: ya no se le suben vídeos). Formato: `H:\Mi unidad\<Tienda>\Vídeos` (y `<Tienda>\Logotipo`). En otro PC la letra puede cambiar: buscar la unidad cuyo nombre de volumen empieza por zertexai.contacto. Tiene 15 GB (10,2 libres el 14-12): mirar el espacio libre antes de copiar.
-
-**Histórico:** desde el 28-11-2026 hay instalado Google Drive para escritorio, con sesión iniciada por el usuario. Aparece como **G:\Mi unidad**. Cada tienda tiene una carpeta «<Nombre tienda> Vídeos» (la primera: `G:\Mi unidad\LoopCradle Vídeos`). Para subir un vídeo basta con copiarlo ahí, y Drive lo sincroniza solo.
+Desde el 28-11-2026 hay instalado Google Drive para escritorio, con sesión iniciada por el usuario. Aparece como **G:\Mi unidad**. Cada tienda tiene una carpeta «<Nombre tienda> Vídeos» (la primera: `G:\Mi unidad\LoopCradle Vídeos`). Para subir un vídeo basta con copiarlo ahí, y Drive lo sincroniza solo.
 
 **Why:** el usuario quiere que le suba los vídeos directamente a Drive, en una carpeta con el nombre de la tienda + «Vídeos».
 

@@ -14,7 +14,7 @@ metadata:
 **flowframes-integrado:** 60 fps con RIFE v4.6, detecta cortes, prioridad baja, crf 14. Python `.venv-img`, ffmpeg de la skill de edición en el PATH, RIFE por junction. Nunca ejecutar instalar_rife.py (descarga a C:). Sustituye a `pulir_60fps.py`.
 
 **Decisiones del usuario (26-11, siguen valiendo):** Wan 3.0 a 720p + Topaz (desde 04-12 a 2048 px, ver [[topaz-a-2048]]) solo lo aprobado diciendo el coste antes; montaje en bruto con su sonido (edita él) salvo que pida edición; flowframes al final.
-**Entrega:** `D:\DROPSHIPPING-OPC\Vídeos listos` (el escritorio está en C:, no usarlo) + SIEMPRE su carpeta del Drive de ZertexAI `H:\Mi unidad\<Tienda>\Vídeos` (desde 14-12), copia comprobada con hash. Ver [[entrega-google-drive]].
+**Entrega:** `D:\DROPSHIPPING-OPC\Vídeos listos` (el escritorio está en C:, no usarlo) + SIEMPRE su carpeta de Drive `G:\Mi unidad\<Producto> Vídeos`, copia comprobada con hash. Ver [[entrega-google-drive]].
 
 **DECIDIDO 02-12-2026:** «cambiar todo a la skill nueva… ahora mismo prevalece lo que diga Raúl» (su mentor). En cualquier choque entre memoria y workflow-videos-ia, manda la SKILL. La memoria solo vale en lo que la skill no contradice.
 **Why:** quiere trabajar como Raúl.
